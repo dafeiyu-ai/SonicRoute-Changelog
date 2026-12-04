@@ -1,6 +1,6 @@
 # SonicRoute-Changelog
 
-[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-41%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-2126%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.01-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
+[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-42%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-2215%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.01-beta-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
 
 > 📜 收录 SonicRoute 每个版本的官方变化，内容来自上游 release 说明原文；源仓库：[kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)，上游发布页：[Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases)。
 
@@ -8,17 +8,17 @@
 
 ## 📥 下载量
 
-**总下载量：2126 次**（41 个版本合计）。数据为 GitHub release 附件下载量快照，统计时间 2026-12-03 18:48；数字会随时间增长。
+**总下载量：2215 次**（42 个版本合计）。数据为 GitHub release 附件下载量快照，统计时间 2026-12-04 21:11；数字会随时间增长。
 
 ![下载量 Top 10](downloads-top10.svg)
 
-前三名合计 **671 次**，占总下载量的 **31.6%**；前十名合计 **1357 次**，占总下载量的 **63.8%**。
+前三名合计 **679 次**，占总下载量的 **30.7%**；前十名合计 **1404 次**，占总下载量的 **63.4%**。
 
-涨幅为与上一快照（2026-12-02 07:54）相比的变化。
+涨幅为与上一快照（2026-12-03 18:48）相比的变化。
 
 ## 🧭 快速导航
 
-- **2026 年 12 月**：[v2.01](#v201)
+- **2026 年 12 月**：[v2.01-beta](#v201-beta) · [v2.01](#v201)
 - **2026 年 11 月**：[v2.00](#v200) · [v1.36](#v136) · [v1.35](#v135) · [v1.34](#v134) · [v1.33](#v133) · [v1.32](#v132) · [v1.31](#v131) · [v1.30](#v130)
 - **2026 年 10 月**：[v1.29](#v129) · [v1.28](#v128) · [v1.27](#v127) · [v1.26](#v126) · [v1.25](#v125) · [v1.24](#v124) · [v1.23](#v123) · [v1.22](#v122) · [v1.21](#v121) · [v1.20](#v120)
 - **2026 年 9 月**：[v1.12r](#v112r) · [v1.19](#v119) · [v1.18](#v118) · [v1.17](#v117) · [v1.16](#v116) · [v1.15](#v115) · [v1.14](#v114) · [v1.13](#v113) · [v1.12](#v112) · [v1.11](#v111) · [v1.10](#v110)
@@ -28,6 +28,7 @@
 
 | 版本 | 发布日期 | 主题 |
 | --- | --- | --- |
+| [v2.01-beta](#v201-beta) | 2026-12-04 | Windows 互联预览版：局域网内两台电脑发现配对、应用与整机音频互传、文件互发 |
 | [v2.01](#v201) | 2026-12-03 | 共享音频转发优化与 Android 双通道协同 |
 | [v2.00](#v200) | 2026-11-28 | 全新开始：.NET 10 Native AOT 单文件便携版、应用路由画布与快速面板、每路转发独立音量上限、Android 八位数字配对、ADB 虚拟屏与 AirPlay 接收 |
 | [v1.36](#v136) | 2026-11-24 | AirPlay 多设备同时输出、Android 未压缩 PCM 与 3 档延迟、捕获兼容 Android 11、多输出键位重映射与主窗口侧栏折叠 |
@@ -80,7 +81,7 @@
 
 发布日期：2026-12-03 · 上游 release：[v2.01](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01)
 
-下载量：**54 次**
+下载量：**108 次**
 
 # 🎧 SonicRoute v2.01
 
@@ -177,11 +178,56 @@ To upgrade the same portable edition, exit it from the system tray and replace i
 
 ---
 
+## v2.01-beta
+
+发布日期：2026-12-04 · 上游 release：[v2.01-beta](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01-beta)
+
+下载量：**27 次**
+
+# SonicRoute Windows 互联 2.01 Beta
+
+> **主题** Windows 互联预览版 · [📥 发布页](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01-beta)
+
+---
+
+基于 SonicRoute 2.01 的 Windows 互联预览版。两台电脑均使用本页的 Full Beta，即可在局域网内发现、配对并连接。[正式版 v2.01](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01)
+
+## Windows 互联
+
+- 在设备页管理已配对的 Windows 电脑。快捷面板可查看对端音频应用，把本机应用拖到对端同时播放。整机声音也可以选择仅在对端播放。
+- 接收的音源可选择本机播放设备，也可转发到已连接的 Android ADB 输出。对端接收使用独立的 WASAPI 会话，修复相关默认会话被静音时非默认输出无声的问题。
+- 已配对电脑之间支持发送文件和文件夹。接收前会显示确认提示，可选择保存位置。
+- Full 和 Lite 都包含快捷面板与设备面板的过渡动画改进。Windows 互联功能随 Full Beta 提供。
+
+## 便携下载
+
+| 版本 | x64 | ARM64 |
+| --- | --- | --- |
+| Full | [下载 EXE](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-x64.exe) | [下载 EXE](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-arm64.exe) |
+| Lite | [下载 EXE](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-Lite-x64.exe) | [下载 EXE](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-Lite-arm64.exe) |
+
+[自动更新清单](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-update.json) · [SHA-256 校验](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SHA256SUMS.txt)
+
+支持 Windows 10 2004（内部版本 19041）及更高版本。首次试用请手动下载，从托盘退出正在运行的 SonicRoute 后再打开 Beta。Beta 的应用内更新检查只读取 Beta 渠道。正式版继续使用原有的正式更新渠道。
+
+<details>
+<summary>English release notes</summary>
+
+Windows Link preview for SonicRoute 2.01. Use Full Beta on both PCs to discover and pair on the local network, share application or system audio, and send files and folders with receiver approval. Received audio can play through local devices or a connected Android ADB output. Full and Lite include the updated panel animations. Download the Beta manually to join its update channel.
+
+</details>
+
+SonicRoute is licensed under GPL-3.0-only.
+
+> [⬆ 返回版本总览](#-版本总览)
+
+---
+
 ## v2.00
 
 发布日期：2026-11-28 · 上游 release：[v2.00](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.00)
 
-下载量：**293 次**
+下载量：**301 次**
 
 # 🎧 SonicRoute v2.00
 
