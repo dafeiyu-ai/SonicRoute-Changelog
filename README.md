@@ -1,6 +1,6 @@
 # SonicRoute-Changelog
 
-[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-42%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-2337%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.01-beta-beta-beta-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
+[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-42%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-2337%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.01-beta-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
 
 > 📜 收录 SonicRoute 每个版本的官方变化，内容来自上游 release 说明原文；源仓库：[kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)，上游发布页：[Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases)。
 
@@ -28,7 +28,7 @@
 
 | 版本 | 发布日期 | 主题 |
 | --- | --- | --- |
-| [v2.01-beta](#v201-beta) | 2026-12-04 | Windows 互联预览版：局域网内两台电脑发现配对、应用与整机音频互传、文件互发 |
+| [v2.01-beta](#v201-beta) | 2026-12-04 | Windows 互联预览、跨电脑音频与文件传输及原生面板动画 |
 | [v2.01](#v201) | 2026-12-03 | 共享音频转发优化与 Android 双通道协同 |
 | [v2.00](#v200) | 2026-11-28 | 全新开始：.NET 10 Native AOT 单文件便携版、应用路由画布与快速面板、每路转发独立音量上限、Android 八位数字配对、ADB 虚拟屏与 AirPlay 接收 |
 | [v1.36](#v136) | 2026-11-24 | AirPlay 多设备同时输出、Android 未压缩 PCM 与 3 档延迟、捕获兼容 Android 11、多输出键位重映射与主窗口侧栏折叠 |
@@ -184,40 +184,91 @@ To upgrade the same portable edition, exit it from the system tray and replace i
 
 下载量：**55 次**
 
-# SonicRoute Windows 互联 2.01 Beta
+# 🎧 SonicRoute v2.01 Beta
 
-> **主题** Windows 互联预览版 · [📥 发布页](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01-beta)
+> **主题** Windows 互联预览、跨电脑音频与文件传输及原生面板动画 · [📥 发布页](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01-beta) · [🏷️ 正式版 v2.01](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01) · [📖 使用指南](https://github.com/kunkunkunQoQ/SonicRoute/wiki/01-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
 
 ---
 
-基于 SonicRoute 2.01 的 Windows 互联预览版。两台电脑均使用本页的 Full Beta，即可在局域网内发现、配对并连接。[正式版 v2.01](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01)
+## ✨ 更新亮点
 
-## Windows 互联
+- 💻 **Windows 互联与局域网配对（Full）**。基于 SonicRoute v2.01 构建的 Windows 互联预览版；两台电脑均使用本页 Full Beta 时，可在设备页发现局域网内的电脑并核对八位数字完成配对与信任管理，支持暂停自动连接与取消配对。
+- 🔊 **跨电脑应用音频、整机声音与多输出转发（Full）**。快捷面板可查看对端音频应用，支持把本机应用拖到对端同时播放，或将整机声音设为仅在对端播放；接收端可将音源路由到本机播放设备或已连接的 Android ADB 输出，并改用独立 WASAPI 会话修复关联默认会话被静音时非默认输出无声的问题。
+- 📁 **已配对电脑间文件与文件夹传输（Full）**。支持在设备页向对端发送文件和文件夹，或浏览并从对端接收文件；接收前会显示确认提示并可选择保存位置，内置路径、空间与占用等校验保护。
+- ✨ **原生面板过渡动画与交互反馈（Full / Lite）**。Full 和 Lite 均包含快捷面板、设备面板与弹出窗口的平滑过渡动画及按需交互反馈，遵循系统动画设置且空闲时无后台轮询。
+- 🔄 **独立 Beta 更新通道（Full / Lite）**。本预览版使用独立的预发布更新通道，应用内更新检查只读取 Beta 渠道，不影响现有正式版更新渠道；首次试用请手动下载安装。
 
-- 在设备页管理已配对的 Windows 电脑。快捷面板可查看对端音频应用，把本机应用拖到对端同时播放。整机声音也可以选择仅在对端播放。
-- 接收的音源可选择本机播放设备，也可转发到已连接的 Android ADB 输出。对端接收使用独立的 WASAPI 会话，修复相关默认会话被静音时非默认输出无声的问题。
-- 已配对电脑之间支持发送文件和文件夹。接收前会显示确认提示，可选择保存位置。
-- Full 和 Lite 都包含快捷面板与设备面板的过渡动画改进。Windows 互联功能随 Full Beta 提供。
+---
 
-## 便携下载
+## 🛠️ 详细更新
 
-| 版本 | x64 | ARM64 |
-| --- | --- | --- |
-| Full | [下载 EXE](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-x64.exe) | [下载 EXE](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-arm64.exe) |
-| Lite | [下载 EXE](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-Lite-x64.exe) | [下载 EXE](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-Lite-arm64.exe) |
+### 1. Full · Windows 互联、跨端音频与文件传输
 
-[自动更新清单](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-update.json) · [SHA-256 校验](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SHA256SUMS.txt)
+- **局域网发现、八位码配对与信任管理**。新增 `WindowsLink`、`WindowsLinkProtocol` 与 `WindowsLinkPeer`，在局域网内通过发现服务（UDP `41075`）与证书身份校验识别对端，核对双方显示的八位数字后建立信任连接；设备页支持管理已配对的 Windows 电脑、暂停自动连接、取消配对，并补齐九语言界面提示。
+- **跨电脑应用共享、整机独占发送与独立 WASAPI 接收**。快捷面板与「应用」画布集成对端音频目录（`WindowsLinkCatalog`）与跨设备拖拽，支持将本机应用拖到对端同时播放，或将整机声音发送至对端并静音本机输出（`PhoneMirrorIsolation`）；接收端（`WindowsLinkAudio` / `ExternalAudioBridge`）可选择本机任意播放设备或转发至已连接的 Android ADB 输出，并通过独立 WASAPI 会话（`AndroidWasapiOutput` / `WasapiPcmPlayer`）修复关联默认会话被静音时非默认输出无声的问题。
+- **文件与文件夹双向传输**。新增 `WindowsLinkFiles`、`WindowsFileLane`、`WindowsFileBatch` 与 `WindowsFileTree`，支持向已配对电脑发送文件或文件夹，也支持从对端浏览目录并拉取文件；接收前显示确认提示并可单独设置保存位置，提供进度跟踪、取消、校验和以及磁盘空间、文件占用与路径边界校验。
 
-支持 Windows 10 2004（内部版本 19041）及更高版本。首次试用请手动下载，从托盘退出正在运行的 SonicRoute 后再打开 Beta。Beta 的应用内更新检查只读取 Beta 渠道。正式版继续使用原有的正式更新渠道。
+### 2. Full 与 Lite · 面板动画与独立 Beta 更新通道
+
+- **快捷面板与设备面板过渡动画**。在 `LayeredWindow.Animation`、`UiFrameClock` 与 `UiHitMap.Interaction` 中改进快捷面板、设备音频面板与音量浮层的进入/退出过渡动画及指针交互反馈，按需驱动帧更新并尊重系统客户端区域动画开关。
+- **独立 Beta 更新通道与 v2.01 基础能力**。基于 SonicRoute v2.01 构建（包含共享 WASAPI 捕获转发优化、Windows 10 2004+ 逐进程回环兼容与 Android 双通道协同）；`UpdateTransport`、`UpdateProtocol` 与 `UpdateInstaller` 启用独立 Beta 预发布更新通道，仅检查带有 Beta 标签的预发布版本，与正式版通道完全隔离。
+
+### 3. 已知限制与验证范围
+
+- **预览版与通道边界**：本版为基于 SonicRoute v2.01 的预发布测试版，Windows 互联功能仅随 Full Beta 提供；首次试用请手动下载并从托盘退出正在运行的 SonicRoute 后再启动。Beta 应用内更新检查只读取 Beta 渠道，正式版继续使用原有正式更新渠道。
+- **ARM64 构建说明**：`SonicRoute-v2.01-beta-arm64.exe` 与 `SonicRoute-v2.01-beta-Lite-arm64.exe` 为交叉编译产物，尚未在原生 ARM64 硬件实机运行验证（仍标为实验版）。
+- **网络与设备环境边界**：Windows 互联的局域网发现、跨电脑音频与文件传输受本地网络隔离与防火墙策略影响；整机声音隔离、网络抖动下的延迟表现以及转发至 Android ADB 输出的实际听感仍以对应系统与物理设备运行结果为准。
 
 <details>
 <summary>English release notes</summary>
 
-Windows Link preview for SonicRoute 2.01. Use Full Beta on both PCs to discover and pair on the local network, share application or system audio, and send files and folders with receiver approval. Received audio can play through local devices or a connected Android ADB output. Full and Lite include the updated panel animations. Download the Beta manually to join its update channel.
+## What’s new
+
+### Full · Windows Link, cross-PC audio routing, and file transfer
+
+- **LAN discovery, eight-digit pairing, and trust management.** Added `WindowsLink`, `WindowsLinkProtocol`, and `WindowsLinkPeer` so two PCs running Full Beta can discover each other on the local network (UDP `41075`), verify certificate identity, and pair by confirming an eight-digit code. The Devices page manages paired PCs, auto-connect pause, unpairing, and nine-language UI prompts.
+- **App audio sharing, system-audio handoff, and isolated WASAPI receive.** Quick Panel and the Apps canvas integrate peer audio catalogs (`WindowsLinkCatalog`) and cross-device drag routing so you can share local apps to play on both PCs or send system audio exclusively to the peer (`PhoneMirrorIsolation`). Received audio (`WindowsLinkAudio` / `ExternalAudioBridge`) can play through any local output or forward to a connected Android ADB output, using an isolated WASAPI audio session (`AndroidWasapiOutput` / `WasapiPcmPlayer`) to fix silent non-default outputs when the related default session is muted.
+- **File and folder transfers between paired PCs.** Added `WindowsLinkFiles`, `WindowsFileLane`, `WindowsFileBatch`, and `WindowsFileTree` to send files and folders or browse and pull files from a paired PC. Transfers require receiver confirmation, allow choosing a per-peer save folder, and enforce progress, cancellation, digest, disk-space, lock, and path-boundary checks.
+
+### Full and Lite · Panel animations and isolated Beta update channel
+
+- **On-demand native panel transitions.** `LayeredWindow.Animation`, `UiFrameClock`, and `UiHitMap.Interaction` add smooth slide/opacity transitions and pointer feedback for Quick Panel, device panels, and popups while respecting system animation settings and avoiding idle background polling.
+- **Isolated Beta update channel on top of v2.01.** Built on SonicRoute v2.01 (including shared WASAPI capture forwarding, Windows 10 2004+ process loopback compatibility, and dual-channel Android cooperation). `UpdateTransport`, `UpdateProtocol`, and `UpdateInstaller` keep in-app Beta update checks isolated to published Beta pre-releases without affecting the stable update channel.
+
+### Scope and limitations
+
+- **Preview and channel boundary.** This is a pre-release preview based on SonicRoute v2.01, and Windows Link is available in Full Beta only. Download Beta manually for first-time use and exit any running SonicRoute instance from the system tray before launching it. Beta checks only the Beta update channel while stable builds stay on the stable channel.
+- **ARM64 builds remain experimental.** `SonicRoute-v2.01-beta-arm64.exe` and `SonicRoute-v2.01-beta-Lite-arm64.exe` are cross-compiled builds without native ARM64 hardware execution testing.
+- **Network and hardware scope.** LAN discovery, cross-PC audio latency under Wi-Fi jitter, system-audio isolation, and forwarding received audio to Android ADB outputs depend on local firewall/network configuration and physical hardware.
 
 </details>
 
-SonicRoute is licensed under GPL-3.0-only.
+---
+
+## 📦 资产下载与校验
+
+按下表选择 Windows 版型和处理器架构即可下载，也可在本页的 **Assets（附件）** 中找到相同文件。体验 Windows 互联时，两台电脑均需使用本页的 **Full Beta**。
+
+| 版本 | 下载 | 说明 |
+| --- | --- | --- |
+| ⭐ **Full Beta**（全功能预览版） | [x64](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-x64.exe) / [ARM64（实验）](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-arm64.exe) | Windows 本机音频、Windows 互联、Android 互联与 AirPlay。单文件 EXE，自带 .NET 10 Native AOT 运行时 |
+| 🪶 **Lite Beta**（纯 PC 轻量预览版） | [x64](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-Lite-x64.exe) / [ARM64（实验）](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-v2.01-beta-Lite-arm64.exe) | Windows 本机音频与新版面板动画（不含 Windows 互联）。单文件 EXE，自带 .NET 10 Native AOT 运行时 |
+| 🏷️ **正式版 v2.01** | [v2.01 发布页](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.01) | 稳定通道版本；Microsoft Store 商店版（[Full](https://apps.microsoft.com/detail/9NQZGRTPM1NT) / [Lite](https://apps.microsoft.com/detail/9N37LQ8SMLF6)）仅提供正式通道 |
+| 📋 **更新清单** | [`SonicRoute-update.json`](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SonicRoute-update.json) | Beta 通道 Protocol 2 便携更新按版型、运行时和架构选包 |
+| 🔒 **校验散列** | [`SHA256SUMS.txt`](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.01-beta/SHA256SUMS.txt) | 便携包与更新清单的 SHA-256 校验值 |
+| 📱 **SonicRoute Android App** | [Android App 下载页](https://github.com/kunkunkunQoQ/SonicRoute-App/releases) / [安装说明](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/README.md#install) | 可选（Android 10+）。已提供正式 APK；不装 App 也可通过 ADB 与电脑互联 |
+
+桌面版需要 Windows 10 2004（内部版本 19041）或更高版本，含 Windows 11。逐进程音频转发从 Windows 10 2004 起尝试，实际可用性取决于运行时能否启动捕获并返回 PCM 音频。
+
+首次试用 Beta 请手动下载对应版型 EXE，从托盘退出正在运行的 SonicRoute 后再打开 Beta，设置和规则沿用原用户数据目录。Beta 的应用内更新检查只读取 Beta 渠道，正式版继续使用原有的正式更新渠道。切换版型或处理器架构时，请手动选择新包。
+
+For first-time Beta use, download the matching portable executable manually, exit any running SonicRoute instance from the system tray, and launch the Beta executable. Your settings and rules stay in the user data directory. In-app update checks in Beta read only the Beta channel, while stable releases continue using the stable channel. Choose a package manually when switching editions or architectures.
+
+---
+
+## 📜 许可证说明（GPL-3.0-only）
+
+本版采用 GPL-3.0-only。第三方组件沿用各自的许可证。[许可证全文](https://github.com/kunkunkunQoQ/SonicRoute/blob/v2.01-beta/LICENSE) · [第三方声明](https://github.com/kunkunkunQoQ/SonicRoute/blob/v2.01-beta/packaging/AndroidLab/THIRD-PARTY-NOTICES.md) · [与 v2.01 比较](https://github.com/kunkunkunQoQ/SonicRoute/compare/v2.01...v2.01-beta)
 
 > [⬆ 返回版本总览](#-版本总览)
 
