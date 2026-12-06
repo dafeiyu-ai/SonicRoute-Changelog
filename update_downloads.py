@@ -117,8 +117,8 @@ def main():
                      f"%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-{total}%20%E6%AC%A1", "徽章总下载量")
     s = replace_once(s, r"%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-\d+%20%E4%B8%AA",
                      f"%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-{len(data)}%20%E4%B8%AA", "徽章收录版本")
-    s = replace_once(s, r"%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v[\d.]+",
-                     f"%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-{latest}", "徽章最新版本")
+    s = replace_once(s, r"(%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-).+?(-[0-9A-Fa-f]{6})",
+                     f"\\g<1>{latest.replace('-', '--')}\\g<2>", "徽章最新版本")
     s = replace_once(s, r"\*\*总下载量：\d+ 次\*\*（\d+ 个版本合计）",
                      f"**总下载量：{total} 次**（{len(data)} 个版本合计）", "总下载量行")
     s = replace_once(s, r"统计时间 \d{4}-\d{2}-\d{2} \d{2}:\d{2}", f"统计时间 {now}", "统计时间")
