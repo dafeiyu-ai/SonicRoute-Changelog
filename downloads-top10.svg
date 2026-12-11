@@ -17,9 +17,8 @@
 <text x="72" y="77" font-size="13" font-weight="700" fill="#1e293b">v2.00</text>
 <text x="166" y="77" font-size="13" fill="#475569">2026-11-28</text>
 <text x="348" y="77" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">304</text>
-<text x="420" y="77" font-size="13" fill="#475569" text-anchor="end">11.6%</text>
-<polygon points="470,73 475,66 480,73" fill="#16a34a"/>
-<text x="492" y="77" font-size="13" font-weight="600" fill="#16a34a" text-anchor="end">+2</text>
+<text x="420" y="77" font-size="13" fill="#475569" text-anchor="end">11.4%</text>
+<text x="492" y="77" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="64" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="64" width="240" height="16" rx="8" fill="url(#bar)"/>
 <rect x="1" y="90" width="778" height="36" fill="#f8fafc"/>
@@ -28,21 +27,20 @@
 <text x="34" y="112" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
 <text x="72" y="113" font-size="13" font-weight="700" fill="#1e293b">v2.02</text>
 <text x="166" y="113" font-size="13" fill="#475569">2026-12-06</text>
-<text x="348" y="113" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">242</text>
-<text x="420" y="113" font-size="13" fill="#475569" text-anchor="end">9.2%</text>
+<text x="348" y="113" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">279</text>
+<text x="420" y="113" font-size="13" fill="#475569" text-anchor="end">10.5%</text>
 <polygon points="470,109 475,102 480,109" fill="#16a34a"/>
-<text x="492" y="113" font-size="13" font-weight="600" fill="#16a34a" text-anchor="end">+104</text>
+<text x="492" y="113" font-size="13" font-weight="600" fill="#16a34a" text-anchor="end">+37</text>
 <rect x="508" y="100" width="240" height="16" rx="8" fill="#eef2f7"/>
-<rect x="508" y="100" width="191" height="16" rx="8" fill="url(#bar)"/>
+<rect x="508" y="100" width="220" height="16" rx="8" fill="url(#bar)"/>
 <line x1="16" y1="162" x2="764" y2="162" stroke="#f1f5f9"/>
 <circle cx="34" cy="144" r="11" fill="#CD7F32"/>
 <text x="34" y="148" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
 <text x="72" y="149" font-size="13" font-weight="700" fill="#1e293b">v1.35</text>
 <text x="166" y="149" font-size="13" fill="#475569">2026-11-21</text>
 <text x="348" y="149" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">202</text>
-<text x="420" y="149" font-size="13" fill="#475569" text-anchor="end">7.7%</text>
-<polygon points="470,145 475,138 480,145" fill="#16a34a"/>
-<text x="492" y="149" font-size="13" font-weight="600" fill="#16a34a" text-anchor="end">+3</text>
+<text x="420" y="149" font-size="13" fill="#475569" text-anchor="end">7.6%</text>
+<text x="492" y="149" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="136" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="136" width="159" height="16" rx="8" fill="url(#bar)"/>
 <rect x="1" y="162" width="778" height="36" fill="#f8fafc"/>
@@ -51,7 +49,7 @@
 <text x="72" y="185" font-size="13" font-weight="700" fill="#1e293b">v1.36</text>
 <text x="166" y="185" font-size="13" fill="#475569">2026-11-24</text>
 <text x="348" y="185" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">180</text>
-<text x="420" y="185" font-size="13" fill="#475569" text-anchor="end">6.9%</text>
+<text x="420" y="185" font-size="13" fill="#475569" text-anchor="end">6.7%</text>
 <text x="492" y="185" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="172" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="172" width="142" height="16" rx="8" fill="url(#bar)"/>
@@ -60,7 +58,7 @@
 <text x="72" y="221" font-size="13" font-weight="700" fill="#1e293b">v2.01</text>
 <text x="166" y="221" font-size="13" fill="#475569">2026-12-03</text>
 <text x="348" y="221" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">164</text>
-<text x="420" y="221" font-size="13" fill="#475569" text-anchor="end">6.3%</text>
+<text x="420" y="221" font-size="13" fill="#475569" text-anchor="end">6.1%</text>
 <text x="492" y="221" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="208" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="208" width="129" height="16" rx="8" fill="url(#bar)"/>
@@ -70,7 +68,7 @@
 <text x="72" y="257" font-size="13" font-weight="700" fill="#1e293b">v1.32</text>
 <text x="166" y="257" font-size="13" fill="#475569">2026-11-14</text>
 <text x="348" y="257" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">160</text>
-<text x="420" y="257" font-size="13" fill="#475569" text-anchor="end">6.1%</text>
+<text x="420" y="257" font-size="13" fill="#475569" text-anchor="end">6.0%</text>
 <text x="492" y="257" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="244" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="244" width="126" height="16" rx="8" fill="url(#bar)"/>
@@ -79,9 +77,8 @@
 <text x="72" y="293" font-size="13" font-weight="700" fill="#1e293b">v1.29</text>
 <text x="166" y="293" font-size="13" fill="#475569">2026-10-27</text>
 <text x="348" y="293" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">109</text>
-<text x="420" y="293" font-size="13" fill="#475569" text-anchor="end">4.2%</text>
-<polygon points="470,289 475,282 480,289" fill="#16a34a"/>
-<text x="492" y="293" font-size="13" font-weight="600" fill="#16a34a" text-anchor="end">+2</text>
+<text x="420" y="293" font-size="13" fill="#475569" text-anchor="end">4.1%</text>
+<text x="492" y="293" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="280" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="280" width="86" height="16" rx="8" fill="url(#bar)"/>
 <rect x="1" y="306" width="778" height="36" fill="#f8fafc"/>
@@ -90,7 +87,7 @@
 <text x="72" y="329" font-size="13" font-weight="700" fill="#1e293b">v1.33</text>
 <text x="166" y="329" font-size="13" fill="#475569">2026-11-18</text>
 <text x="348" y="329" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">97</text>
-<text x="420" y="329" font-size="13" fill="#475569" text-anchor="end">3.7%</text>
+<text x="420" y="329" font-size="13" fill="#475569" text-anchor="end">3.6%</text>
 <text x="492" y="329" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="316" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="316" width="76" height="16" rx="8" fill="url(#bar)"/>
@@ -99,7 +96,7 @@
 <text x="72" y="365" font-size="13" font-weight="700" fill="#1e293b">v1.31</text>
 <text x="166" y="365" font-size="13" fill="#475569">2026-11-08</text>
 <text x="348" y="365" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">91</text>
-<text x="420" y="365" font-size="13" fill="#475569" text-anchor="end">3.5%</text>
+<text x="420" y="365" font-size="13" fill="#475569" text-anchor="end">3.4%</text>
 <text x="492" y="365" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="352" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="352" width="71" height="16" rx="8" fill="url(#bar)"/>
@@ -108,7 +105,7 @@
 <text x="72" y="401" font-size="13" font-weight="700" fill="#1e293b">v1.19</text>
 <text x="166" y="401" font-size="13" fill="#475569">2026-09-21</text>
 <text x="348" y="401" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">89</text>
-<text x="420" y="401" font-size="13" fill="#475569" text-anchor="end">3.4%</text>
+<text x="420" y="401" font-size="13" fill="#475569" text-anchor="end">3.3%</text>
 <text x="492" y="401" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="388" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="388" width="70" height="16" rx="8" fill="url(#bar)"/>
