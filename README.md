@@ -1,6 +1,6 @@
 # SonicRoute-Changelog
 
-[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-44%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-2668%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.02--beta-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
+[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-44%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-2675%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.02--beta-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
 
 > 📜 收录 SonicRoute 每个版本的官方变化，内容来自上游 release 说明原文；源仓库：[kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)，上游发布页：[Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases)。
 
@@ -8,17 +8,17 @@
 
 ## 📥 下载量
 
-**总下载量：2668 次**（44 个版本合计）。数据为 GitHub release 附件下载量快照，统计时间 2026-12-11 19:56；数字会随时间增长。
+**总下载量：2675 次**（44 个版本合计）。数据为 GitHub release 附件下载量快照，统计时间 2026-12-11 21:06；数字会随时间增长。
 
 ![下载量 Top 10](downloads-top10.svg)
 
-前三名合计 **785 次**，占总下载量的 **29.4%**；前十名合计 **1675 次**，占总下载量的 **62.8%**。
+前三名合计 **792 次**，占总下载量的 **29.6%**；前十名合计 **1682 次**，占总下载量的 **62.9%**。
 
-涨幅为与上一快照（2026-12-10 08:59）相比的变化。
+涨幅为与上一快照（2026-12-07 07:05）相比的变化。
 
 ## 🧭 快速导航
 
-- **2026 年 12 月**：[v2.02](#v202) · [v2.01-beta](#v201-beta) · [v2.01](#v201)
+- **2026 年 12 月**：[v2.02-beta](#v202-beta) · [v2.02](#v202) · [v2.01-beta](#v201-beta) · [v2.01](#v201)
 - **2026 年 11 月**：[v2.00](#v200) · [v1.36](#v136) · [v1.35](#v135) · [v1.34](#v134) · [v1.33](#v133) · [v1.32](#v132) · [v1.31](#v131) · [v1.30](#v130)
 - **2026 年 10 月**：[v1.29](#v129) · [v1.28](#v128) · [v1.27](#v127) · [v1.26](#v126) · [v1.25](#v125) · [v1.24](#v124) · [v1.23](#v123) · [v1.22](#v122) · [v1.21](#v121) · [v1.20](#v120)
 - **2026 年 9 月**：[v1.12r](#v112r) · [v1.19](#v119) · [v1.18](#v118) · [v1.17](#v117) · [v1.16](#v116) · [v1.15](#v115) · [v1.14](#v114) · [v1.13](#v113) · [v1.12](#v112) · [v1.11](#v111) · [v1.10](#v110)
@@ -28,6 +28,7 @@
 
 | 版本 | 发布日期 | 主题 |
 | --- | --- | --- |
+| [v2.02-beta](#v202-beta) | 2026-12-09 | Windows 互联配对简化、可选外网中继、蓝牙接收与主题背景 |
 | [v2.02](#v202) | 2026-12-06 | Windows Link 局域网互联、蓝牙 A2DP 接收、主题背景裁切与便携配置迁移 |
 | [v2.01-beta](#v201-beta) | 2026-12-04 | Windows 互联预览、跨电脑音频与文件传输及原生面板动画 |
 | [v2.01](#v201) | 2026-12-03 | 共享音频转发优化与 Android 双通道协同 |
@@ -76,13 +77,126 @@
 
 ## 📜 完整版变化记录
 
-以下为 43 个版本的完整发布说明原文，按发布日期倒序排列；每章末尾可返回[版本总览](#-版本总览)。
+以下为 44 个版本的完整发布说明原文，按发布日期倒序排列；每章末尾可返回[版本总览](#-版本总览)。
+
+## v2.02-beta
+
+发布日期：2026-12-09 · 上游 release：[v2.02-beta](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.02-beta)
+
+下载量：**29 次**
+
+# 🎧 SonicRoute v2.02 Beta
+
+> **主题** Windows 互联配对简化、可选外网中继、蓝牙接收与主题背景 · [📥 发布页](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.02-beta) · [🏷️ 正式版 v2.02](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.02) · [📖 使用指南](https://github.com/kunkunkunQoQ/SonicRoute/wiki/01-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+
+---
+
+## ✨ 更新亮点
+
+- 💻 **Windows 互联配对与自动重连（Full）**。在设备页查找同一局域网的电脑，双方核对八位数字后即可配对。已配对电脑可自动重连，继续共享应用或整机声音、双向传输文件和文件夹。
+- 🌐 **可选外网中继（Full）**。首次在局域网配对后，两端可各保存一次相同的自建中继地址与密钥。新建连接时优先走局域网直连，直连失败时才尝试中继。
+- 🔵 **蓝牙音频接收与快捷设备入口（Full）**。可接收已配对蓝牙设备的 A2DP 音频，选择本机输出或已连接的 Android ADB 输出。快捷设备面板汇集蓝牙、Windows 互联和 AirPlay。
+- 🎨 **自定义背景与配置迁移（Full / Lite）**。主窗口、快捷面板、副窗和设备页支持背景图片与裁切预览。新版 `.srconfig` 可一起备份设置、规则、播放路由和背景等资源。
+- 🔄 **独立 Beta 更新通道（Full / Lite）**。v2.01 Beta 用户可从应用内检查更新。首次加入 Beta 请手动选择对应版型和架构；正式版继续通过正式通道接收更新。
+
+---
+
+## 🛠️ 详细更新
+
+### 1. Full · Windows 互联、蓝牙与 Android
+
+- **跨电脑音频与文件**。可在快捷面板查看对端音源，选择双端同播、仅目标播放或归还音源。支持双向浏览和传输文件、文件夹，接收前可确认并选择保存位置。
+- **自建中继与连接状态**。已配对设备通过中继时仍使用 Windows 互联的端到端 TLS 会话。设备页显示「局域网直连」或「外网中继」。当前中继连接保持使用，下一次建立连接时再优先尝试直连。[自建中继指南](https://github.com/kunkunkunQoQ/SonicRoute/blob/v2.02-beta/tools/windows-link-relay/README.md)
+- **蓝牙、AirPlay 与 Android**。新增 A2DP 接收和捕获端点恢复。Android 辅助组件按设备报告音频和视频编码器能力，界面据此限制码率和帧率范围，并改进音频会话与 ADB 异常处理。
+
+### 2. Full 与 Lite · 主题、配置与稳定性
+
+- **背景图片与面板交互**。支持在裁切窗口内预览、平移和缩放图片。侧栏与快捷面板按需播放过渡动画，发布说明支持选择和复制文本。
+- **便携配置与重启恢复**。`.srconfig` v2 支持资源归档、旧格式导入和失败回滚。导入时保留本机配对信任等设备绑定信息，遇到含脚本动作的自动化规则会提示确认。
+- **进程追踪与应用名称**。改进长进程名的退出匹配，并在缺少应用显示名时用可执行文件信息补全。
+
+### 3. 本次合入的 PR 与修复
+
+- **Windows、配置与 ADB 稳定性。** [PR #18](https://github.com/kunkunkunQoQ/SonicRoute/pull/18)
+  - 桌面镜像输出发生故障时单独重连受影响的端点。删除已保存的多输出选择后，即使 Full 和 Lite 先后修改过配置，删除也能持久生效。
+  - Full 和 Lite 共用配置时，可合并对不同字段的修改，并拒绝对同一字段的冲突写入。修复并发启动时读取失败、导出漏掉另一版刚保存的设置，以及旧自动化编辑窗口覆盖最新启用状态和调度记录的问题。恢复默认设置会在重启交接成功后执行。
+  - Windows 互联遇到临时网络错误时继续进行局域网发现，批量传输累计显示进度，对端应用图标偶发返回空结果时会限次重试。
+  - 更新恢复记录按 EXE 文件名隔离，兼容旧记录并清理遗留的更新准备状态。Android ADB 辅助组件给停止 Opus 编码时的等待加上时限。发布验证覆盖辅助组件变更，性能报告统一匿名化进程标识。
+- **自动更新、自动化与音频路由。** [PR #19](https://github.com/kunkunkunQoQ/SonicRoute/pull/19)
+  - 恢复 Native AOT 便携版的定时更新检查和更新结果显示。安装前的更新交接中止时，程序会在确认原文件完好后尝试重新启动原版本。
+  - 同一配置下的自动化规则按最新状态保存，避免一次性任务重复执行。规则名称过长或与 Windows 保留文件名冲突时可正常保存。编辑器阻止保存零动作规则，已移除的启动目标也不会从旧的播放镜像配置恢复。
+  - 区分同名但地址不同的蓝牙设备。多个路由别名指向同一物理输出时，镜像只送出一路声音，并采用响度最高的可用路由。批量调音量会避开另一 SonicRoute 实例的隐藏会话。
+  - Android 媒体能力版本过期时重新读取参数并重试订阅，已发出的写入操作保持单次执行。路由测试音直接从选定的手机输出开始播放。
+- **Windows 互联的私有中继与连接恢复（Full）。** 文件单独传输时通过加密心跳保持控制连接。中继仍在建立时，若发现可用的局域网直连会优先使用直连。等待连接的租约正常到期后会及时续订。 [PR #20](https://github.com/kunkunkunQoQ/SonicRoute/pull/20)
+- **Windows 互联的配对界面与中继配置（Full）。** 设备页优先显示已配对电脑和实际连接路径，简化首次配对引导与一次性中继设置，保留自动重连和暂停连接操作。 [PR #21](https://github.com/kunkunkunQoQ/SonicRoute/pull/21)
+
+### 4. 已知限制与验证范围
+
+- **Windows 互联**。双端需使用 Full。首次配对需要两台电脑处于可互通的局域网。跨网连接需自行部署双方都能访问的中继服务，互联范围为音频与文件。
+- **系统与硬件**。桌面端要求 Windows 10 2004（内部版本 19041）或更高版本。ARM64 包为实验性交叉编译产物，本次未做原生 ARM64 硬件验证。双机跨网、蓝牙及手机音频表现取决于实际网络、适配器与设备。
+
+---
+
+<details>
+<summary>English release notes</summary>
+
+## What’s new
+
+### Full · Windows Link, Bluetooth, and Android
+
+- **Simpler Windows Link pairing and reconnection.** Find both PCs on the same LAN and confirm the matching eight-digit code. Paired PCs can reconnect automatically, share app or system audio, and browse or transfer files and folders in either direction.
+- **Optional self-hosted Internet relay.** Pair on the LAN first, then save the same relay address and key on both PCs. New connections prefer direct LAN access and use the relay when direct access fails. Windows Link keeps its end-to-end TLS session over the relay. The Devices page shows the current route. [Private relay setup](https://github.com/kunkunkunQoQ/SonicRoute/blob/v2.02-beta/tools/windows-link-relay/README.md)
+- **Bluetooth A2DP reception and device shortcuts.** Route received audio to a local output or a connected Android device via ADB. The Quick Panel groups Bluetooth, Windows Link, and AirPlay. The Android helper reports device-specific encoder bounds and improves audio-session and ADB error handling.
+
+### Full and Lite · Themes, settings, and Beta updates
+
+- **Custom backgrounds and interface motion.** Crop and preview backgrounds for the main window, Quick Panel, extra panel, and Devices page. Panel transitions run on demand, and release notes support text selection and copying.
+- **Portable configuration backups.** Version 2 `.srconfig` archives include settings, rules, routes, and theme assets. Restore supports older formats, preserves device-bound trust, and rolls back on failure. This build also improves process-exit tracking, output routing, and updater handoff.
+- **Dedicated Beta update channel.** Existing v2.01 Beta users can check for updates in the app. Download the matching package manually to join Beta. Stable builds continue to use the stable update channel.
+
+### Pull request fixes in this Beta
+
+- **Windows, configuration, and ADB stability.** Reconnect a failed desktop mirror output independently and persist removed output selections across editions. Merge independent Full/Lite settings edits, reject same-field conflicts, preserve current automation state, read the latest saved settings during export, and reset settings after a successful restart handoff. LAN discovery recovers from transient errors, transfer progress accumulates across batches, and empty peer icons are retried. Update recovery is scoped by EXE filename, Opus shutdown waits are bounded, Android helper changes trigger release validation, and benchmark process labels are anonymized consistently. [PR #18](https://github.com/kunkunkunQoQ/SonicRoute/pull/18)
+- **Portable updates, automation, and audio routing.** Restore scheduled update checks and result reporting, and relaunch the verified original executable when a handoff stops before installation. Prevent duplicate one-shot automation runs, handle reserved or long rule filenames, require at least one action, and keep deleted launch targets removed. Preserve distinct Bluetooth addresses, deduplicate mirror output to the same physical endpoint, and exclude the other SonicRoute instance's hidden sessions from batch volume changes. Retry Android media subscriptions with refreshed parameters and play the test tone on the selected phone output. [PR #19](https://github.com/kunkunkunQoQ/SonicRoute/pull/19)
+- **Private relay and connection recovery (Full).** Encrypted heartbeats keep control sessions open during file-only transfers. Newly available LAN routes take priority while a relay connection is still being established, and expired waiting leases renew promptly. [PR #20](https://github.com/kunkunkunQoQ/SonicRoute/pull/20)
+- **Pairing and relay setup (Full).** Show paired PCs first and display the actual connection route. Simplify initial LAN pairing and one-time relay setup while preserving automatic reconnection and the pause controls. [PR #21](https://github.com/kunkunkunQoQ/SonicRoute/pull/21)
+
+### Scope and limitations
+
+- Windows Link requires Full on both PCs and LAN access for the initial pairing. Internet relay connections require a reachable private relay deployment. Windows 10 2004 (build 19041) or later is required. ARM64 packages are experimental cross-builds and have not been run on native ARM64 hardware for this release.
+
+</details>
+
+---
+
+## 📦 资产下载与校验
+
+按下表选择版型和处理器架构。首次试用 Beta 时，从系统托盘退出正在运行的 SonicRoute，再打开下载的 EXE。
+
+| 版本 | 下载 | 说明 |
+| --- | --- | --- |
+| ⭐ **Full Beta**（全功能预览版） | [x64](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.02-beta/SonicRoute-v2.02-beta-x64.exe) / [ARM64（实验）](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.02-beta/SonicRoute-v2.02-beta-arm64.exe) | Windows 本机音频、Windows 互联、蓝牙 A2DP、Android 互联与 AirPlay。单文件 .NET 10 Native AOT EXE |
+| 🪶 **Lite Beta**（纯 PC 轻量预览版） | [x64](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.02-beta/SonicRoute-v2.02-beta-Lite-x64.exe) / [ARM64（实验）](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.02-beta/SonicRoute-v2.02-beta-Lite-arm64.exe) | Windows 本机音频、主题和面板交互。单文件 .NET 10 Native AOT EXE |
+| 🏷️ **正式版 v2.02** | [v2.02 发布页](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.02) | 正式通道便携版及 Microsoft Store 入口 |
+| 📋 **更新清单** | [`SonicRoute-update.json`](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.02-beta/SonicRoute-update.json) | Beta 通道通过 Protocol 2 按版型、运行时和架构选择便携包 |
+| 🔒 **校验散列** | [`SHA256SUMS.txt`](https://github.com/kunkunkunQoQ/SonicRoute/releases/download/v2.02-beta/SHA256SUMS.txt) | 四个便携包及更新清单的 SHA-256 |
+| 📱 **SonicRoute Android App** | [Android App 下载页](https://github.com/kunkunkunQoQ/SonicRoute-App/releases) / [安装说明](https://github.com/kunkunkunQoQ/SonicRoute-App/blob/main/README.md#install) | Android 10+ 可选，也可通过 ADB 与电脑互联 |
+
+---
+
+## 📜 许可证说明（GPL-3.0-only）
+
+本版采用 GPL-3.0-only，第三方组件沿用各自的许可证。[许可证全文](https://github.com/kunkunkunQoQ/SonicRoute/blob/v2.02-beta/LICENSE) · [第三方声明](https://github.com/kunkunkunQoQ/SonicRoute/blob/v2.02-beta/packaging/AndroidLab/THIRD-PARTY-NOTICES.md) · [与 v2.01 Beta 比较](https://github.com/kunkunkunQoQ/SonicRoute/compare/v2.01-beta...v2.02-beta)
+
+> [⬆ 返回版本总览](#-版本总览)
+
+---
 
 ## v2.02
 
 发布日期：2026-12-06 · 上游 release：[v2.02](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.02)
 
-下载量：**279 次**
+下载量：**286 次**
 
 # 🎧 SonicRoute v2.02
 
