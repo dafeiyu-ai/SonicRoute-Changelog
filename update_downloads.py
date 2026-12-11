@@ -129,7 +129,7 @@ def main():
                          f"涨幅为与上一快照（{prev_time}）相比的变化。", "涨幅脚注")
     changed_chapters = []
     for tag, v in data.items():
-        pat = re.compile(r"(## " + re.escape(tag) + r"\b.*?下载量：\*\*)\d+(\s*次\*\*)", re.S)
+        pat = re.compile(r"(## " + re.escape(tag) + r"(?![\w-]).*?下载量：\*\*)\d+(\s*次\*\*)", re.S)
         s2, n = pat.subn(lambda m: m.group(1) + str(v["downloads"]) + m.group(2), s, count=1)
         if n == 1:
             changed_chapters.append(tag)
