@@ -1,8 +1,8 @@
 {
-  "snapshot_time": "2026-12-16 08:50",
+  "snapshot_time": "2026-12-17 08:27",
   "versions": {
     "v2.10": {
-      "downloads": 73,
+      "downloads": 134,
       "date": "2026-12-15"
     },
     "v2.02-beta": {
@@ -18,7 +18,7 @@
       "date": "2026-12-04"
     },
     "v2.01": {
-      "downloads": 165,
+      "downloads": 166,
       "date": "2026-12-03"
     },
     "v2.00": {
