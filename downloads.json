@@ -1,8 +1,8 @@
 {
-  "snapshot_time": "2026-12-18 08:11",
+  "snapshot_time": "2026-12-19 08:26",
   "versions": {
     "v2.10": {
-      "downloads": 183,
+      "downloads": 244,
       "date": "2026-12-15"
     },
     "v2.02-beta": {
@@ -94,7 +94,7 @@
       "date": "2026-10-01"
     },
     "v1.19": {
-      "downloads": 89,
+      "downloads": 98,
       "date": "2026-09-21"
     },
     "v1.18": {
@@ -118,11 +118,11 @@
       "date": "2026-09-12"
     },
     "v1.13": {
-      "downloads": 17,
+      "downloads": 21,
       "date": "2026-09-11"
     },
     "v1.12": {
-      "downloads": 23,
+      "downloads": 27,
       "date": "2026-09-09"
     },
     "v1.11": {
