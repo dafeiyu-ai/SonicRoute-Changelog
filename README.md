@@ -1,6 +1,6 @@
 # SonicRoute-Changelog
 
-[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-45%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-3108%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.10-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
+[![上游仓库](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E4%BB%93%E5%BA%93-kunkunkunQoQ%2FSonicRoute-181717?style=flat-square&logo=github)](https://github.com/kunkunkunQoQ/SonicRoute) ![收录版本](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%89%88%E6%9C%AC-45%20%E4%B8%AA-007EC6?style=flat-square) ![总下载量](https://img.shields.io/badge/%E6%80%BB%E4%B8%8B%E8%BD%BD%E9%87%8F-3136%20%E6%AC%A1-4CAF50?style=flat-square) ![最新版本](https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC-v2.10-FF9800?style=flat-square) ![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0--only-9E9E9E?style=flat-square)
 
 > 📜 收录 SonicRoute 每个版本的官方变化，内容来自上游 release 说明原文；源仓库：[kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)，上游发布页：[Releases](https://github.com/kunkunkunQoQ/SonicRoute/releases)。
 
@@ -8,13 +8,13 @@
 
 ## 📥 下载量
 
-**总下载量：3108 次**（45 个版本合计）。数据为 GitHub release 附件下载量快照，统计时间 2026-12-18 21:06；数字会随时间增长。
+**总下载量：3136 次**（45 个版本合计）。数据为 GitHub release 附件下载量快照，统计时间 2026-12-19 10:59；数字会随时间增长。
 
 ![下载量 Top 10](downloads-top10.svg)
 
-前三名合计 **984 次**，占总下载量的 **31.7%**；前十名合计 **1989 次**，占总下载量的 **64.0%**。
+前三名合计 **995 次**，占总下载量的 **31.7%**；前十名合计 **2007 次**，占总下载量的 **64.0%**。
 
-涨幅为与上一快照（2026-12-15 17:59）相比的变化。
+涨幅为与上一快照（2026-12-18 08:11）相比的变化。
 
 ## 🧭 快速导航
 
@@ -84,7 +84,7 @@
 
 发布日期：2026-12-15 · 上游 release：[v2.10](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v2.10)
 
-下载量：**233 次**
+下载量：**244 次**
 
 # 🎧 SonicRoute v2.10
 
@@ -2192,7 +2192,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-21 · 上游 release：[v1.19](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.19)
 
-下载量：**89 次**
+下载量：**98 次**
 
 # 🎧 SonicRoute v1.19 正式版
 
@@ -2505,7 +2505,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-11 · 上游 release：[v1.13](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.13)
 
-下载量：**17 次**
+下载量：**21 次**
 
 # 🎧 SonicRoute v1.13 正式版
 
@@ -2555,7 +2555,7 @@ sr "游戏开黑"
 
 发布日期：2026-09-09 · 上游 release：[v1.12](https://github.com/kunkunkunQoQ/SonicRoute/releases/tag/v1.12)
 
-下载量：**23 次**
+下载量：**27 次**
 
 # 🎧 SonicRoute v1.12 正式版
 
