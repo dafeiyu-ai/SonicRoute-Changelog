@@ -26,12 +26,12 @@
 <text x="34" y="112" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
 <text x="72" y="113" font-size="13" font-weight="700" fill="#1e293b">v2.10</text>
 <text x="166" y="113" font-size="13" fill="#475569">2026-12-15</text>
-<text x="348" y="113" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">364</text>
-<text x="420" y="113" font-size="13" fill="#475569" text-anchor="end">10.9%</text>
+<text x="348" y="113" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">368</text>
+<text x="420" y="113" font-size="13" fill="#475569" text-anchor="end">11.1%</text>
 <polygon points="470,109 475,102 480,109" fill="#16a34a"/>
 <text x="492" y="113" font-size="13" font-weight="600" fill="#16a34a" text-anchor="end">+4</text>
 <rect x="508" y="100" width="240" height="16" rx="8" fill="#eef2f7"/>
-<rect x="508" y="100" width="195" height="16" rx="8" fill="url(#bar)"/>
+<rect x="508" y="100" width="197" height="16" rx="8" fill="url(#bar)"/>
 <rect x="1" y="126" width="778" height="36" fill="#eff6ff"/>
 <line x1="16" y1="162" x2="764" y2="162" stroke="#f1f5f9"/>
 <circle cx="34" cy="144" r="11" fill="#CD7F32"/>
@@ -49,7 +49,7 @@
 <text x="72" y="185" font-size="13" font-weight="700" fill="#1e293b">v1.35</text>
 <text x="166" y="185" font-size="13" fill="#475569">2026-11-21</text>
 <text x="348" y="185" font-size="13" font-weight="600" fill="#1e293b" text-anchor="end">208</text>
-<text x="420" y="185" font-size="13" fill="#475569" text-anchor="end">6.3%</text>
+<text x="420" y="185" font-size="13" fill="#475569" text-anchor="end">6.2%</text>
 <text x="492" y="185" font-size="13" fill="#94a3b8" text-anchor="end">—</text>
 <rect x="508" y="172" width="240" height="16" rx="8" fill="#eef2f7"/>
 <rect x="508" y="172" width="111" height="16" rx="8" fill="url(#bar)"/>
